@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**Kunal-yadav7/Kunal-yadav7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I am Kunal Rao! 👋
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- B.Tech CSE Core Student at K.R. Mangalam University, Gurugram.
+- Currently learning Python, HTML, CSS and Git/GitHub workflows.
+- Interested in Web Development and Software Development.
+- Building practical projects and improving my programming skills.
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python (Beginner) |
+| Web Development | HTML, CSS |
+| Tools | Git, GitHub, Git Bash, VS Code |
+| Concepts | Version Control, Markdown, HTML Structure |
+
+## Featured Projects
+
+- **Online Mart Website**
+  - Developed an e-commerce website using HTML and CSS.
+  - [View Project](https://github.com/Kunal-yadav7/Online-mart-project)
+
+- **CSE103 Lab Repository**
+  - Git workflows, version control and Markdown documentation.
+  - [View Project](https://github.com/kunalrao959/cse103_lab)
+
+## Currently Working On
+
+- Semester 1 lab projects.
+- Improving Python and web development skills.
+- Practising Git and GitHub workflows.
+
+## Connect With Me
+
+- **LinkedIn:** https://www.linkedin.com/in/kunal-a61806430
+- **Email:** kunalrao959@gmail.com
+- **GitHub:** https://github.com/Kunal-yadav7
+
